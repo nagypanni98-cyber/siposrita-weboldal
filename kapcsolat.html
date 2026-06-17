@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sipos Rita</title>
+
+    <!-- Bootstrap -->
+    <link href="css/bootstrap-4.4.1.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet" type="text/css">
+    <!-- Glass styled contact cards -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="kapcsolat-page" style="padding-top: 70px; background-image: url('images/kapcsolat background_v2.jpg'); background-repeat: no-repeat; background-size: cover; background-attachment: fixed;">
+
+<div class="kapcsolat-title-centerwrap">
+  <div class="kapcsolat-title-responsive">
+    <div class="kapcsolat-title-line"></div>
+    <div class="kapcsolat-title-text">KAPCSOLAT</div>
+    <div class="kapcsolat-title-line"></div>
+  </div>
+</div>
+
+<!-- 🔹 TELJES SZÉLESSÉGŰ FEJLÉC + MENÜ --> 
+<header class="container-fluid">
+<nav class="navbar fixed-top navbar-expand-lg navbar-light"> <a class="navbar-brand" href="index.html">sipos rita</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent1" aria-controls="navbarSupportedContent1" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon"></span> </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent1">
+      <ul class="navbar-nav">
+        <li class="nav-item active"> <a class="nav-link" href="rólam.html">rólam <span class="sr-only">(current)</span></a> </li>
+        <li class="nav-item"> <a class="nav-link" href="média.html">média</a> </li>
+        <li class="nav-item"> <a class="nav-link" href="sajtó.html">sajtó</a> </li>
+		<li class="nav-item"> <a class="nav-link" href="repertoár.html">repertoár</a> </li>
+		<li class="nav-item"> <a class="nav-link" href="szakmai_eredmenyek.html">szakmai eredmények</a> </li>
+     </ul>
+    </div>
+  </nav>
+</header>
+</header>
+
+<section class="container-fluid text-center py-5 hero-section"></section> 
+
+
+
+
+<!-- Glass styled contact cards and message form -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<div class="container">
+  
+  <div class="glasscard-row">
+    <div class="glasscard">
+      <div class="icon"><i class="fa-brands fa-facebook-f"></i></div>
+      <span class="glasscard-text">https://www.facebook.com/ritaveronikasipos</span>
+    </div>
+    <div class="glasscard">
+      <div class="icon"><i class="fa-brands fa-instagram"></i></div>
+      <span class="glasscard-text">ritasipos_soprano</span>
+    </div>
+  </div>
+  <div class="glass-card" style="flex-direction: column; align-items: stretch;">
+    <h4 class="mb-3" style="color:#fff;">Lépj kapcsolatba velem</h4>
+    <form>
+      <div class="form-group mb-2">
+        <input type="text" class="form-control" placeholder="Név" required>
+      </div>
+      <div class="form-group mb-2">
+        <input type="email" class="form-control" placeholder="Email cím" required>
+      </div>
+      <div class="form-group mb-2">
+        <textarea class="form-control" rows="4" placeholder="Üzenet" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Küldés</button>
+    </form>
+  </div>
+</div>
+
+<style>
+.kapcsolat-title-centerwrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 120px;
+  margin-bottom: 40px;
+}
+.kapcsolat-title-responsive {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: clamp(180px, 38vw, 440px);
+  max-width: 90vw;
+}
+.kapcsolat-title-line {
+  width: 100%;
+  height: 2px;
+  background: #fff;
+  opacity: 0.7;
+  margin: clamp(10px, 2vw, 18px) 0;
+  border-radius: 2px;
+  transition: width 0.3s;
+}
+.kapcsolat-title-text {
+  font-family: 'Voyage Bold', serif;
+  font-size: clamp(2.2rem, 7vw, 4.2rem);
+  color: #fff;
+  letter-spacing: 0.1em;
+  font-weight: bold;
+  text-align: center;
+  line-height: 1.1;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+/* Törölve: .glass-card, .glass-card .icon, .glass-card form .form-control, .glass-card form .form-control::placeholder, .glass-card form .btn-primary */
+.glass-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 20px 30px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #fff;
+  font-size: 1.2rem;
+}
+.glass-card .icon {
+  font-size: 2rem;
+  width: 40px;
+  text-align: center;
+}
+.glass-card form .form-control {
+  background: rgba(255,255,255,0.2);
+  border: 1px solid rgba(255,255,255,0.3);
+  color: #fff;
+}
+.glass-card form .form-control::placeholder {
+  color: #eee;
+}
+.glass-card form .btn-primary {
+  background: #12284c;
+  border: none;
+}
+</style>
+
+</body>
+</html>

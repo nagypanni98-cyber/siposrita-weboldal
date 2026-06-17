@@ -1,0 +1,995 @@
+body.szakmai-eredmenyek-page {
+  background: url('images/szakmai eredmenyek hatter-01.jpg') no-repeat center center fixed !important;
+  background-size: cover !important;
+}
+/* Glass card title: CarlBrown Regular, csak egy szabály! */
+.glass-card-title {
+  font-family: 'CarlBrown Regular', serif !important;
+  font-weight: normal !important;
+  font-style: normal !important;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  display: inline-block;
+  position: relative;
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+}
+.glass-card-underline {
+  position: absolute;
+  left: 25%;
+  bottom: 0;
+  width: 50%;
+  height: 12px;
+  border-bottom: 1px solid #fff;
+  border-radius: 0 0 20px 20px;
+  transition: border-radius 0.3s, height 0.3s, background 0.3s, width 0.3s, left 0.3s;
+  background: transparent;
+  z-index: 0;
+}
+.glass-card-title:hover .glass-card-underline {
+  height: 32px;
+  border-radius: 32px;
+  background: rgba(178,198,230,0.25);
+}
+@media (max-width: 700px) {
+  .glass-card-underline {
+    left: 0;
+    width: 100%;
+  }
+}
+/* Glass card title underline fix: underline is as wide as the text on mobile, 50% wide and centered under the text on desktop */
+.glass-card-underline {
+  position: absolute;
+  left: 25%;
+  bottom: 0;
+  width: 50%;
+  height: 12px;
+  border-bottom: 1px solid #fff;
+  border-radius: 0 0 20px 20px;
+  transition: border-radius 0.3s, height 0.3s, background 0.3s, width 0.3s, left 0.3s;
+  background: transparent;
+  z-index: 0;
+}
+@media (max-width: 700px) {
+  .glass-card-underline {
+    left: 0;
+    width: 100%;
+  }
+}
+/* Glass card underline for sajtó.html */
+.glass-card-underline {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 50%;
+  height: 12px;
+  border-bottom: 1px solid #fff;
+  border-radius: 0 0 20px 20px;
+  transition: border-radius 0.3s, height 0.3s, background 0.3s, width 0.3s, left 0.3s;
+  background: transparent;
+  z-index: 0;
+}
+@media (max-width: 700px) {
+  .glass-card-underline {
+    width: 100%;
+    left: 0;
+  }
+}
+body.sajto-page {
+  background: url('images/sajto-oldal-hatter.jpg') no-repeat center center fixed !important;
+  background-size: cover !important;
+}
+body.rolam-page {
+  background: url('images/rolam-oldal-hatter.jpg') no-repeat center center fixed !important;
+  background-size: cover !important;
+}
+/* Csak a repertoar-page (repertoár.html) oldalra háttérkép */
+body.repertoar-page {
+  background: url('images/repertoar-oldal-hatter.jpg') no-repeat center center fixed !important;
+  background-size: cover !important;
+}
+/* Csak a media-page (média.html) oldalra háttérkép */
+body.media-page {
+  background: url('images/média-oldal-háttér.jpg') no-repeat center center fixed !important;
+  background-size: cover !important;
+}
+/* Modal overlay fix pozíció, teljes képernyő, középre igazítás */
+.modal.fade.show {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  /* ...existing code... */
+}
+
+/* Lightbox modal - teljes képernyős, reszponzív */
+#szakmai-pic.modal.show,
+#pic.modal.show {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+#szakmai-pic .modal-dialog,
+#pic .modal-dialog {
+  max-width: 95vw;
+  width: 95vw;
+  margin: 0 auto;
+}
+
+#szakmai-pic .modal-gallery-img-wrapper img,
+#pic .modal-gallery-img-wrapper img {
+  max-width: 85vw;
+  max-height: 85vh;
+  width: auto;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.7);
+}
+
+@media (max-width: 600px) {
+  #szakmai-pic .modal-dialog,
+  #pic .modal-dialog {
+    max-width: 100vw;
+    width: 100vw;
+  }
+  #szakmai-pic .modal-gallery-img-wrapper img,
+  #pic .modal-gallery-img-wrapper img {
+    max-width: 95vw;
+    max-height: 70vh;
+  }
+  #szakmai-pic .modal-arrow,
+  #pic .modal-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 1.2rem;
+  }
+  #szakmai-pic .modal-arrow-left,
+  #pic .modal-arrow-left {
+    left: -18px;
+  }
+  #szakmai-pic .modal-arrow-right,
+  #pic .modal-arrow-right {
+    right: -18px;
+  }
+}
+
+/* Főcímek (h2) stílusa - önálló blokkban, nem beágyazva! */
+h2 {
+  font-weight: 500;
+  font-family: 'Zodiak Bold';
+  font-size: clamp(1.1rem, 3vw, 2.2rem);
+  margin-top: 70px;
+  margin-bottom: 45px;
+  border-bottom: 1px solid #ffffffa9;
+  padding-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+h5 {
+  color: #fff;
+  font-family: "Zodiak bold";
+  font-style: italic;
+  font-size: clamp(1.1rem, 2.5vw, 1.7rem);
+}
+
+p {
+  color: #ccc;
+  font-family: "Zodiak thin";
+  font-size: clamp(1rem, 2vw, 1.25rem);
+}
+.modal-gallery-flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+}
+
+.modal-gallery-img-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 90vw;
+  margin: 0 auto;
+}
+
+.modal-gallery-img-wrapper img {
+  display: block;
+  max-width: 90vw;
+  max-height: 80vh;
+  margin: 0 auto;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+/* --- OPERA LISTA STÍLUSOK --- */
+.opera-list {
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+  padding: 0 10px;
+  text-align: left;
+}
+.composer-block {
+  margin-bottom: 22px;
+}
+.composer-name {
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 1.13rem;
+  font-family: "Zodiak bold", serif;
+  margin-bottom: 2px;
+}
+.opera-roles {
+  color: #ffffff;
+  font-size: 1rem;
+  font-style: italic;
+  margin-left: 12px;
+}
+/* --- MODAL GALLERY STYLES (EGYSÉGESÍTETT) --- */
+/* --- Törölve: duplikált modal-gallery-flex, modal-gallery-img-wrapper, modal-gallery-img-wrapper img --- */
+.modal-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.3);
+  border: none;
+  color: #fff;
+  font-size: 2.5rem;
+  padding: 0 18px;
+  z-index: 1000;
+  cursor: pointer;
+  border-radius: 50%;
+  opacity: 0.8;
+  transition: background 0.2s, opacity 0.2s;
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.modal-arrow-left {
+  left: -48px;
+}
+.modal-arrow-right {
+  right: -48px;
+}
+.modal-arrow:hover {
+  background: rgba(0,0,0,0.6);
+  opacity: 1;
+}
+.close-modal-x {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 2.2rem;
+  color: #fff;
+  background: rgba(0,0,0,0.3);
+  border: none;
+  z-index: 1001;
+  cursor: pointer;
+  opacity: 0.85;
+  transition: opacity 0.2s;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.close-modal-x:hover {
+  opacity: 1;
+}
+@media (max-width: 600px) {
+  .modal-gallery-img-wrapper img {
+    max-width: 98vw;
+    max-height: 60vh;
+  }
+  .modal-arrow {
+    width: 38px;
+    height: 38px;
+    font-size: 1.5rem;
+    padding: 0 10px;
+  }
+  .modal-arrow-left {
+    left: -24px;
+  }
+  .modal-arrow-right {
+    right: -24px;
+  }
+  .close-modal-x {
+    top: 8px;
+    right: 8px;
+    width: 36px;
+    height: 36px;
+    font-size: 1.5rem;
+  }
+}
+.modal-content, .modal-body {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+@font-face {
+  font-family: 'Voyage Bold';
+  src: url('fonts/Voyage-Bold.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Zodiak thin';
+  src: url('fonts/Zodiak-Thin.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'CarlBrown Regular';
+  src: url('fonts/CarlBrown.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+.repertoar-page  body {
+      background: #111;
+      color: #fff;
+    }
+    .wrapper {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+/* ...existing code... */
+    .border-start {
+      border-color: #666 !important;
+    }
+
+.composer {
+  text-align: left;
+  min-width: 120px;
+  max-width: 40%;
+  font-style: italic;
+  padding-left: 100px;
+  line-height: 1.5;
+}
+.work {
+ 
+   /* Removed media queries for .hero-image-wrapper */
+ 
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 20px;
+  padding-bottom: 50px;
+}
+
+.card {
+  flex: 0 0 clamp(220px, 22vw, 320px);
+  aspect-ratio: 4 / 5;
+  height: auto;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  scroll-snap-align: start;
+  cursor: pointer;
+  transition: transform .3s;
+  margin: 0 14px; /* boxok között rés */
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    background: #222;
+}
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85); /* Sötétebb háttér, elhalványítja az oldalt */
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  margin-top: 50px;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 10px;
+  background: transparent !important; /* Nincs fehér háttér */
+  box-shadow: none !important;
+}
+
+/* Font imports */
+@font-face {
+  font-family: "CarlBrown Regular";
+  src: url('fonts/CarlBrown.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Clash Display Light";
+  src: url('fonts/ClashDisplay-Variable.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+/* Rólam oldal heading stílusok */
+
+.rolam-page h1 {
+  color: #ffffff;
+  font-family: "Zodiak Light";
+  font-style: italic;
+  font-size: clamp(1.5rem, 5vw, 2.7rem);
+  font-weight: 300;
+  letter-spacing: 2px;
+  padding-top: 60px;
+  text-align: center;
+}
+
+.rolam-page h2 {
+  color: #ffffff;
+  font-family: "Zodiak Light";
+  font-style: italic;
+  font-size: clamp(1.1rem, 3.5vw, 2.1rem);
+  font-weight: 400;
+  letter-spacing: 1px;
+  padding-bottom: 60px;
+  text-align: center;
+}
+
+.rolam-page h3 {
+  color: #ffffff;
+  font-family: "Zodiak Light";
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+
+
+
+html,
+body {
+  height: 100%;
+  min-height: 100vh;
+}
+
+
+body {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #ffffff;
+  font-family: "Montserrat", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.modal-arrow-left {
+  left: -48px;
+}
+.modal-arrow-right {
+  right: -48px;
+}
+
+@media (max-width: 600px) {
+  .modal-gallery-img-wrapper img {
+    max-width: 98vw;
+    max-height: 60vh;
+  }
+  .modal-arrow {
+    width: 38px;
+    height: 38px;
+    font-size: 1.5rem;
+    padding: 0 10px;
+  }
+  .modal-arrow-left {
+    left: -24px;
+  }
+  .modal-arrow-right {
+    right: -24px;
+  }
+  .close-modal-x {
+    top: 8px;
+    right: 8px;
+    width: 36px;
+    height: 36px;
+    font-size: 1.5rem;
+  }
+}
+
+/* NAVBAR STÍLUS */
+.navbar {
+  background: transparent !important;
+  transition: transform 200ms ease-in-out;
+  will-change: transform;
+}
+
+/* Navbar typography & alignment */
+/* Brand on the left using CarlBrown regular; nav items on the right using Clash Display Light in small-caps */
+.navbar-brand {
+  font-family: "CarlBrown Regular";
+  font-size: clamp(1.2rem, 5vw, 2.5rem);
+  font-weight: 400;
+  text-transform: none;
+  margin-right: auto; /* keep brand left */
+}
+.navbar .navbar-collapse {
+  justify-content: flex-end; /* push nav items to the right */
+  margin-left: auto; /* push entire collapse container to the right */
+}
+.navbar .nav-link {
+  font-family: "Clash Display Light";
+  font-variant-caps: all-small-caps;
+  text-transform: none;
+  font-size: 1.5rem;
+}
+
+.navbar a {
+  color: #ffffff !important;
+}
+/* HERO SZEKCIÓ */
+
+.hero-image {
+  display: block;
+  margin: 0 auto 40px;
+  width: 60%;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 250px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+  transform: translateY(0) scale(1);
+  transition: transform 240ms ease, box-shadow 240ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-image,
+  .hero-image:hover {
+    transition: none;
+    transform: none;
+  }
+}
+
+.about-section {
+  padding-top: 100px;
+  padding-bottom: 150px;
+}
+
+.about-text {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-family: "Clash Display Light";
+  line-height: 1.6;
+  font-weight: 300;
+  text-align: left;
+  max-width: fit-content;
+  width: min(2200px, 90%);
+  margin: 0 auto;
+}
+
+/* Body text paragraphs left-aligned */
+h3 {
+  text-align: justify !important;
+}
+
+/* Body text paragraphs */
+h3 {
+.work {
+  text-align: right;
+  flex: 1 1 0;
+  min-width: 0;
+  font-weight: bold;
+}
+
+  text-align: justify !important;
+}
+
+/* KÖR ALAKÚ MENÜK */
+.img-circle {
+  /* responsive square image that always stays a perfect circle */
+  width: clamp(130px, 14vw, 220px);
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  border-radius: 50%;
+  box-shadow: 0 10px 20px rgba(2, 2, 2, 0.6);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Menu row / items layout */
+.menu-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px 28px; /* reduced horizontal gap to bring circles closer */
+  align-items: flex-start;
+  padding: 36px 12px;
+  width: min(2200px, 90%);
+  max-width: 2200px;
+  margin: 0 auto 120px;
+}
+
+.menu-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: auto;
+}
+
+.menu-item .img-circle {
+  width: clamp(140px, 16vw, 220px);
+  aspect-ratio: 1 / 1;
+}
+
+.menu-item .menu-label {
+  margin-top: 20px;
+  text-align: center;
+  color: #ffffff;
+  font-size: 18px;
+  text-transform: uppercase;
+  font-family: "Cascadia Code Light";
+}
+
+/* Spread items across the available width on larger screens */
+@media (min-width: 1000px) {
+  .menu-row {
+    justify-content: space-between;
+    gap: 20px 24px;
+  }
+  .menu-item {
+    width: auto;
+    flex: 0 1 16%;
+    max-width: 260px;
+  }
+  .menu-item .img-circle {
+    width: clamp(160px, 12vw, 260px);
+    aspect-ratio: 1 / 1;
+  }
+}
+
+.circle-link:hover .img-circle,
+.circle-link:focus .img-circle {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 18px 36px rgba(2, 2, 2, 0.7);
+}
+
+/* IDÉZET */
+.carousel {
+  position: relative;
+  overflow: visible;
+  max-width: 1600px;
+  padding: 32px 18px;
+  border-radius: 28px;
+  margin: 0 auto 90px;
+
+  /* frosted glass base: subtle translucent gradient + blur + saturation */
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.06) 0%,
+    rgba(255, 255, 255, 0.02) 100%
+  );
+  /* stronger internal blur for smokier/frosted feel */
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  transition: box-shadow 200ms ease, transform 200ms ease;
+}
+
+.carousel::before {
+  /* subtle top-left sheen */
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  top: -10%;
+  left: -10%;
+  width: 60%;
+  height: 50%;
+  background: radial-gradient(
+    closest-side,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0) 60%
+  );
+  transform: rotate(-10deg);
+  filter: blur(8px);
+  opacity: 0.9;
+  z-index: 2;
+}
+
+.carousel:hover {
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  transform: translateY(-2px);
+}
+.quote-section{
+  padding-bottom: 50px;
+  padding-top: 50px;
+  display: flex;
+  width: 100%;
+}
+.quote-section::after {
+  /* smoky vignette around the outer parts */
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: -1000px 0 -210px 0;
+  border-radius: inherit;
+  z-index: 1;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0, 0, 0, 0.096) 45%,
+    rgba(0, 0, 0, 0.63) 100%
+  );
+  filter: blur(18px);
+  opacity: 1;
+}
+
+.quote-text {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 1.05rem;
+  font-style: italic;
+  text-align: justify;
+  font-family: "Zodiak Thin";
+  font-style: italic;
+  line-height: 1.6;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
+  position: relative;
+  z-index: 3;
+}
+
+/* Animált idézet szekció a szakmai eredmények oldalhoz */
+.quote-section {
+  margin-top: 32px;
+  margin-bottom: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  position: relative;
+}
+.animated-quote {
+  opacity: 0;
+  transform: translateY(40px);
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  color: #fff;
+  font-family: 'Zodiak Light';
+  font-style: italic;
+  line-height: 1.6;
+  background: rgba(255, 255, 255, 0.103);
+  border-radius: 35px;
+  padding: 20px 20px;
+  box-shadow: 0 4px 24px rgba(255, 255, 255, 0.295);
+  width: 60%;
+  max-width: 100%;
+  margin: 0 auto;
+  transition: opacity 0.8s cubic-bezier(.4,0,.2,1), transform 0.8s cubic-bezier(.4,0,.2,1);
+  word-break: break-word;
+}
+.animated-quote.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.szakmai-cim {
+  text-align: center;
+  font-family: 'Zodiak Bold';
+  font-size: clamp(1.3rem, 3vw, 2.3rem);
+  margin-top: 30px;
+  margin-bottom: 60px;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  border-bottom: 1px solid #ffffffa9;
+  padding-bottom: 8px;
+  width: 60%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  z-index: 2;
+}
+/* Szakmai tapasztalatok, elismerések szöveg stílusa */
+.szakmai-leiras {
+  text-align: center;
+  color: #e0e0e0;
+  font-family: 'Zodiak Thin';
+  font-style: italic;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  margin: 0 auto 40px auto;
+  width: 60%;
+  max-width: 100%;
+  line-height: 1.7;
+  padding-top: 40px;
+  padding-bottom: 20px;
+}
+.szakmai-alcim {
+  text-align: center;
+  font-family: 'Zodiak Light';
+  font-style: italic;
+  font-size: clamp(1.2rem, 3vw, 2rem);
+  color: #fff;
+  margin: 60px auto 24px auto;
+  letter-spacing: 1px;
+  font-weight: 500;
+  border: none;
+  text-transform: none;
+  padding-bottom: 0;
+  padding-top: 20px;
+}
+
+.szakmai-galeria {
+  display: flex;
+  overflow-x: auto;
+  gap: 24px;
+  padding: 12px 0 24px 0;
+  scrollbar-width: thin;
+  scrollbar-color: #888 #22222256;
+  justify-content: safe center;
+}
+
+.szakmai-galeria img {
+  height: 260px;
+  border-radius: 16px;
+  object-fit: cover;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.384);
+  background: #222;
+  flex: 0 0 auto;
+  transition: transform 0.2s;
+}
+.szakmai-galeria img:hover {
+  transform: scale(1.04);
+}
+.szakmai-szekcio-bg {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  background: #161719d7;
+  padding: 30px 0 40px 0;
+  box-sizing: border-box;
+}
+.szakmai-szekcio {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  margin-top: 32px;
+}
+/* Hide-on-scroll helper */
+.navbar-hidden {
+  transform: translateY(-100%) !important;
+}
+
+/* Visible-on-scroll background: translucent white at 10% */
+.navbar-bg {
+  background: rgba(255, 255, 255, 0.10) !important;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+.tudomanyos-leiras {
+  text-align: center;
+  color: #e0e0e0;
+  font-family: 'Zodiak Thin';
+  font-style: italic;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.7;
+  background: #161719d7;
+  padding: 30px 0 40px 0;
+  box-sizing: border-box;
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  margin-bottom: 40px;
+}
+
+.tudomanyos-leiras h1 {
+  max-width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+}
+.tudomanyos-leiras p {
+  max-width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: justify;
+}
+
+.tudomanyos-dij {
+  text-align: center !important;
+}
+.custom-arrow {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+  outline: none !important;
+  box-shadow: none !important;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+.custom-arrow.slick-prev {
+  left: 12px;
+}
+.custom-arrow.slick-next {
+  right: 12px;
+}
+.carousel:hover .custom-arrow,
+.custom-arrow:focus {
+  opacity: 1;
+}
+.custom-arrow:hover, .custom-arrow:focus, .custom-arrow:active {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  outline: none !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  transform: translateY(-50%) scale(1.08);
+}
+.custom-arrow svg {
+  display: block;
+  pointer-events: none;
+}
+
+.dropdown-toggle, .dropdown-content span {
+  font-family: 'Zodiak thin', serif !important;
+  font-style: normal !important;
+}
+
+/* === GLASSCARD LAYOUT FOR KAPCSOLAT === */
+.glasscard-row {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+.glasscard {
+  width: 48%;
+  max-width: 600px;
+  min-width: 300px;
+  margin: 0 auto;
+  background: rgba(255,255,255,0.10);
+  border-radius: 16px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.2);
+  backdrop-filter: blur(8px);
+  padding: 24px;
+  color: #fff;
+  box-sizing: border-box;
+}
+@media (max-width: 900px) {
+  .glasscard-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .glasscard {
+    width: 95%;
+    min-width: unset;
+    padding: 16px;
+  }
+}
+
+/* Glasscard social szöveg igazítás */
+.glasscard-text {
+  font-size: 1.18rem;
+  text-align: left;
+  display: block;
+  word-break: break-all;
+  margin-left: 0;
+}
+
+

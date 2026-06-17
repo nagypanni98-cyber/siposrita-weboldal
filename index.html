@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sipos Rita</title>
+
+    <!-- Bootstrap -->
+    <link href="css/bootstrap-4.4.1.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background: url('images/fooldal-hatter.jpg') no-repeat center center fixed; background-size: cover;">
+
+  <!-- 🔹 TELJES SZÉLESSÉGŰ FEJLÉC + MENÜ -->
+  <header class="container py-3">
+      <div class="container">
+          <nav class="navbar navbar-expand-lg navbar-light">
+              <button class="navbar-toggler" type="button" data-toggle="collapse"
+                      data-target="#navbarSupportedContent1"
+                      aria-controls="navbarSupportedContent1"
+                      aria-expanded="false"
+                      aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+              </button> 
+          </nav>
+      </div>
+  </header>
+
+
+
+  <!-- 🔹 HERO RÉSZ (kép + szöveg) TELJES SZÉLESSÉGEN -->
+  <section id="hero" class="hero-section">
+      <img src="images/fooldal fokep design-05.png" alt="Hero" class="hero-image";>
+
+	
+      <div id="about" class="about-section">
+          <h1 class="about-text">
+           Sipos Rita Veronika kecskeméti születésű énekművész, kutató. A Solis Consort Régizenei Együttes és a Szegedi Bartók Béla Nőikar szólistája, többször fellépett már az SZTE Bartók Béla Művészeti Kar szimfonikus zenekarával, együtt dolgozott az Egri Szimfonikus Zenekarral és a LavioLa Régizenei Együttessel. 
+2023-ban Új Nemzi Kiválóság Ösztöndíjas, 2024-ben és 2025-ben Egyetemi Kutatói Program előadóművészeti ösztöndíjasa. Kutatásaival a 37. Országos Tudományos Diákköri Konferencián történelmi sikert aratott: első és harmadik helyezésével az SZTE Bartók Béla Művészeti Kar történetében másodszor ért el ilyen eredményt. 
+
+          </h1>
+      </div>
+  </section>
+
+
+  <!-- 🔹 KÖR ALAKÚ MENÜK -->
+  <main id="menu" class="menu-section">
+    <div class="menu-row">
+      <div class="menu-item">
+        <a href="rólam.html" class="circle-link">
+          <img src="images/IMG_20250924_190334.jpg" alt="Rólam" class="img-circle img-fluid">
+        </a>
+        <div class="menu-label">rólam</div>
+      </div>
+
+      <div class="menu-item">
+        <a href="média.html" class="circle-link">
+          <img src="images/IMG_20251018_203238.jpg" alt="Média" class="img-circle img-fluid">
+        </a>
+        <div class="menu-label">média</div>
+      </div>
+
+      <div class="menu-item">
+        <a href="sajtó.html" class="circle-link">
+          <img src="images/IMG_2255.jpeg" alt="Sajtó" class="img-circle img-fluid">
+        </a>
+        <div class="menu-label">sajtó</div>
+      </div>
+
+      <div class="menu-item">
+        <a href="repertoár.html" class="circle-link">
+          <img src="images/_DSC5392.jpg" alt="Repertoár" class="img-circle img-fluid">
+        </a>
+        <div class="menu-label">repertoár</div>
+      </div>
+
+      <div class="menu-item">
+        <a href="szakmai_eredmenyek.html" class="circle-link">
+          <img src="images/IMG_2121.jpeg" alt="Szakmai eredmények" class="img-circle img-fluid">
+        </a>
+        <div class="menu-label">szakmai eredmények</div>
+      </div>
+
+      <div class="menu-item">
+        <a href="kapcsolat.html" class="circle-link">
+          <img src="images/Rita-55.jpg" alt="Kapcsolat" class="img-circle img-fluid">
+        </a>
+        <div class="menu-label">kapcsolat</div>
+      </div>
+    </div>
+  </main>
+    
+
+	<div class="quote-section">
+  <div id="quoteCarousel" class="carousel slide" data-ride="carousel">
+    
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <p class="quote-text">
+          “Az éneklés számomra egyszerre élvezet és felelősség. Lenyűgözőnek tartom, ahogy a zene képes az elmét megszólítani az érzelmeken és emberi tapasztalatokon keresztül. Munkámban tudatosan keresem a különböző stílusok és gondolkodásmódok találkozási pontjait, és ebben a kutatás segít kiigazodni. Különösen izgalmasnak tartom azt a folyamatot, ahogyan az elemzés, valamint a történeti és esztétikai kontextus hatással van az előadói döntésekre.”
+        </p>
+      </div>
+</div>
+  
+
+  
+
+
+  <!-- Egyedi overlay menü HTML -->
+  <div class="custom-menu-overlay" id="customMenuOverlay" style="display:none;">
+    <div class="custom-menu-content">
+      <a href="rólam.html" class="nav-link">RÓLAM</a>
+      <a href="média.html" class="nav-link">MÉDIA</a>
+      <a href="repertoár.html" class="nav-link">REPERTOÁR</a>
+      <a href="sajtó.html" class="nav-link">SAJTÓ</a>
+      <a href="#" class="nav-link">SZAKMAI EREDMÉNYEK</a>
+      <a href="kapcsolat.html" class="nav-link">KAPCSOLAT</a>
+    </div>
+  </div>
+
+  <!-- jQuery + Bootstrap JS -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap-4.4.1.js"></script>
+  <script src="js/navbar-hide.js"></script>
+
+  <script>
+  // Egyedi overlay menü JS
+  $(function() {
+    var $overlay = $('#customMenuOverlay');
+    var $content = $overlay.find('.custom-menu-content');
+    var $toggler = $('.navbar-toggler');
+
+    $toggler.on('click', function(e) {
+      e.preventDefault();
+      if ($overlay.is(':visible')) {
+        $content.removeClass('custom-menu-open');
+        setTimeout(function() { $overlay.hide(); }, 550);
+      } else {
+        $overlay.show();
+        setTimeout(function() { $content.addClass('custom-menu-open'); }, 10);
+      }
+    });
+
+    // Menü zárása overlay-re vagy menüpontra kattintva
+    $overlay.on('click', function(e) {
+      if ($(e.target).is($overlay) || $(e.target).is('.nav-link')) {
+        $content.removeClass('custom-menu-open');
+        setTimeout(function() { $overlay.hide(); }, 550);
+      }
+    });
+  });
+  </script>
+
+</body>
+</html>
